@@ -1,0 +1,17 @@
+{
+  "name": "Teselia — Reinos de bolsillo",
+  "short_name": "Teselia",
+  "description": "Estrategia por turnos con tribus low-poly. Juega sin conexión.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#13203a",
+  "theme_color": "#13203a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Teselia">
+<meta name="theme-color" content="#13203a">
+<meta name="description" content="Teselia: estrategia por turnos de tribus low-poly. Funciona sin conexión.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<title>Teselia</title>
+<meta name="claude:search" content="Teselia es un juego de estrategia por turnos con tribus low-poly en un mapa isométrico. Explorás, fundás ciudades, investigás tecnologías, entrenás unidades y combatís contra bots o amigos en el mismo teléfono. Incluye ruinas con reliquias para elegir, estilo roguelike de cartas. Similar a juegos 4X de bolsillo.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="map"></canvas>
+<div id="hud" class="hidden">
+  <div class="hud-left"><button id="btnMenu" class="icon-btn" aria-label="Menú"></button><div id="tribeBadge"></div></div>
+  <div class="hud-center"><div class="pill stars"><span id="hStarIcon" style="width:20px;height:20px;display:inline-flex"></span><b id="hStars">0</b><span class="inc" id="hIncome">+0</span></div></div>
+  <div class="hud-right"><div class="pill" id="hTurn">Turno 1</div><button id="btnTech" class="icon-btn" aria-label="Tecnologías"></button></div>
+</div>
+<div id="relicBar" class="hidden"></div>
+<div id="hScoreBox" class="hidden"></div>
+<div id="panel"></div>
+<button id="btnNext" class="hidden"></button>
+<button id="btnEnd" class="hidden"></button>
+<div id="toasts"></div>
+<script>/*JS*/</script>
+<script>
+document.addEventListener('gesturestart', e => e.preventDefault());
+document.addEventListener('dblclick', e => e.preventDefault());
+window.addEventListener('load', () => {
+  TS.UI.init();
+  if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude|anthropic/.test(location.hostname)) {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+});
+</script>
+</body>
+</html>
