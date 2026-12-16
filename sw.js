@@ -1,5 +1,5 @@
 /* Teselia — service worker: funciona sin conexión */
-const CACHE = 'teselia-v1.0.0';
+const CACHE = 'teselia-v1.0.1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

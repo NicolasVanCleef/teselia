@@ -76,7 +76,7 @@ body.sheet-open #btnEnd,body.sheet-open #btnNext{bottom:calc(var(--sheet-h,0px) 
 .note{font-size:12.5px;color:var(--mut);font-weight:700;line-height:1.35}
 
 /* Toasts */
-#toasts{position:fixed;top:calc(var(--sat) + 96px);left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:6px;z-index:30;pointer-events:none}
+#toasts{position:fixed;top:calc(var(--sat) + 96px);left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:6px;z-index:70;pointer-events:none}
 .toast{background:rgba(14,24,44,.95);border:1px solid var(--line);border-radius:14px;padding:8px 14px 8px 8px;font-weight:800;font-size:13.5px;display:flex;align-items:center;gap:8px;
   box-shadow:0 6px 18px rgba(0,0,0,.35);animation:tin .25s ease, tout .3s ease 2.4s forwards;max-width:88vw}
 .toast img{width:30px;height:30px}
@@ -84,7 +84,7 @@ body.sheet-open #btnEnd,body.sheet-open #btnNext{bottom:calc(var(--sheet-h,0px) 
 @keyframes tout{to{opacity:0;transform:translateY(-6px)}}
 
 /* Modales y pantallas */
-.overlay{position:fixed;inset:0;z-index:40;background:rgba(8,14,28,.72);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(var(--sat) + 14px) 14px calc(var(--sab) + 14px);animation:fin .2s ease}
+.overlay{position:fixed;inset:0;z-index:60;background:rgba(8,14,28,.72);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(var(--sat) + 14px) 14px calc(var(--sab) + 14px);animation:fin .2s ease}
 @keyframes fin{from{opacity:0}}
 .mbox{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:18px;width:100%;max-width:440px;max-height:100%;overflow-y:auto;box-shadow:0 12px 40px rgba(0,0,0,.45);animation:pin .25s cubic-bezier(.2,1.3,.5,1);touch-action:pan-y}
 @keyframes pin{from{transform:scale(.9);opacity:0}}

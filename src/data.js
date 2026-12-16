@@ -4,7 +4,7 @@ const G = (typeof window !== 'undefined' ? window : globalThis);
 G.TS = G.TS || {};
 const TS = G.TS;
 
-TS.VERSION = '1.0.0';
+TS.VERSION = '1.0.1';
 
 /* ---------- Tribus ---------- */
 TS.TRIBES = [
